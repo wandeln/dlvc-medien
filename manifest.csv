@@ -1,0 +1,333 @@
+﻿Vorlesung;Pfad im LaTeX;Trim;Datei im Paket;Hinweis (automatisch);KB
+01;Slides/01/imgs/autonomous driving.jpg;;VL01/autonomous_driving.jpg;;157
+01;Slides/01/imgs/deep learning brain cancer.jpg;;VL01/deep_learning_brain_cancer.jpg;;77
+01;Slides/01/imgs/dalle2_einhorn_reitet_regenbogen.jpeg;;VL01/dalle2_einhorn_reitet_regenbogen.jpg;;245
+01;Slides/01/imgs/sora.jpg;;VL01/sora.jpg;;218
+01;Slides/01/imgs/magic3d_nvidia.jpg;;VL01/magic3d_nvidia.jpg;;28
+01;Slides/01/imgs/CV_vc_CG.png;;VL01/CV_vc_CG.png;;347
+01;Slides/01/imgs/CV_vc_CG_small.png;;VL01/CV_vc_CG_small.png;;45
+01;imgs/otherslides2/pg_0007.pdf;10cm 3cm 0cm 0cm;VL01/pg_0007_ausschnitt1.jpg;Vektor-PDF mit englischem Text;157
+01;imgs/otherslides2/pg_0010.pdf;0cm 4cm 0cm 2cm;VL01/pg_0010_ausschnitt1.jpg;Vektor-PDF mit Text;116
+01;imgs/otherslides2/pg_0013.pdf;0cm 2cm 4cm 2cm;VL01/pg_0013_ausschnitt1.jpg;Vektor-PDF mit Text;162
+01;imgs/otherslides2/pg_0009.pdf;0cm 1.7cm 4cm 2cm;VL01/pg_0009_ausschnitt1.jpg;Vektor-PDF mit Text;102
+01;imgs/otherslides2/pg_0012.pdf;0cm 1.7cm 4cm 2cm;VL01/pg_0012_ausschnitt1.jpg;Vektor-PDF mit Text;165
+01;imgs/otherslides2/pg_0011.pdf;0cm 1.5cm 0cm 2cm;VL01/pg_0011_ausschnitt1.jpg;Vektor-PDF mit Text;140
+01;imgs/pg_0015.pdf;0cm 1.5cm 0cm 3cm;VL01/pg_0015_ausschnitt1.jpg;Vektor-PDF mit Text;165
+01;imgs/pg_0017.pdf;0cm 1.5cm 0cm 0cm;VL01/pg_0017_ausschnitt1.jpg;Vektor-PDF mit Text;424
+01;imgs/pg_0020.pdf;0.1cm 1.5cm 0cm 2cm;VL01/pg_0020_ausschnitt1.jpg;Vektor-PDF mit Text;182
+01;imgs/pg_0021.pdf;0cm 4cm 0cm 0.5cm;VL01/pg_0021_ausschnitt1.jpg;Vektor-PDF mit Text;232
+01;Slides/01/imgs/The_geometry_for_the_rendering_equation.jpg;;VL01/The_geometry_for_the_rendering_equation.jpg;;15
+01;Slides/01/imgs/superresolution_problem.png;;VL01/superresolution_problem.jpg;;135
+01;Slides/01/imgs/MnistExamples.png;;VL01/MnistExamples.png;;64
+01;imgs/food.jpg;;VL01/food.jpg;;56
+01;imgs/pg_0023.pdf;0cm 1.5cm 0cm 0cm;VL01/pg_0023_ausschnitt1.jpg;Vektor-PDF mit englischem Text;580
+01;imgs/sportres.png;;VL01/sportres.jpg;;136
+01;imgs/DeepReflectance.png;;VL01/DeepReflectance.png;;156
+01;imgs/blurred.png;;VL01/blurred.png;;296
+01;imgs/overlay.png;;VL01/overlay.png;;306
+01;Slides/01/imgs/3d_unet_segmentation.png;;VL01/3d_unet_segmentation.jpg;;124
+01;Slides/01/imgs/faster_rcnn.png;;VL01/faster_rcnn.jpg;;397
+01;Slides/01/imgs/mask_rcnn.png;;VL01/mask_rcnn.jpg;;221
+01;Slides/01/imgs/human_pose_estimation.png;;VL01/human_pose_estimation.png;;235
+01;imgs/imageCapt.png;;VL01/imageCapt.jpg;;277
+01;imgs/genStory.jpeg;;VL01/genStory.jpg;;165
+01;Slides/01/imgs/superresolution.png;0cm 4cm 0cm 0cm;VL01/superresolution_ausschnitt1.jpg;;279
+01;imgs/pokemon.png;;VL01/pokemon.png;;178
+01;imgs/Gan1.jpg;;VL01/Gan1.jpg;;102
+01;Slides/01/imgs/GAN_latent_vector_arithmetic.png;;VL01/GAN_latent_vector_arithmetic.jpg;;157
+01;Slides/01/imgs/artbreeder.png;;VL01/artbreeder.jpg;;168
+01;Slides/01/imgs/gaugan2.png;;VL01/gaugan2.jpg;;180
+01;imgs/neuralstyle.png;;VL01/neuralstyle.jpg;;140
+01;imgs/Karras.png;;VL01/Karras.jpg;;172
+01;Slides/01/imgs/bing_image_creator.jpeg;;VL01/bing_image_creator.jpg;;279
+01;imgs/gox519.jpg;;VL01/gox519.jpg;;20
+01;imgs/neurons.jpg;;VL01/neurons.jpg;;57
+01;imgs/action_potential.jpg;;VL01/action_potential.jpg;;38
+01;imgs/neuron_mathematical_model.png;;VL01/neuron_mathematical_model.jpg;;82
+01;imgs/sigmoid.png;;VL01/sigmoid.png;;58
+01;imgs/multi_layer_neural_net.png;;VL01/multi_layer_neural_net.jpg;;125
+02;imgs/dl5_2.png;;VL02/dl5_2.png;;86
+02;imgs/dl5_3.png;;VL02/dl5_3.png;;113
+02;imgs/otherslides2/pg_0016.pdf;0cm 1.5cm 0cm 5.5cm;VL02/pg_0016_ausschnitt1.jpg;Vektor-PDF mit englischem Text;126
+02;imgs/otherslides2/pg_0017.pdf;0cm 1.5cm 0cm 0cm;VL02/pg_0017_ausschnitt1.png;Vektor-PDF mit englischem Text;250
+02;imgs/otherslides2/pg_0019.pdf;0cm 1.5cm 0cm 0cm;VL02/pg_0019_ausschnitt1.jpg;Vektor-PDF mit englischem Text;246
+02;imgs/otherslides2/pg_0020.pdf;0cm 1.5cm 0cm 0cm;VL02/pg_0020_ausschnitt1.jpg;Vektor-PDF mit englischem Text;119
+02;imgs/otherslides2/pg_0027.pdf;0cm 3.5cm 0cm 5cm;VL02/pg_0027_ausschnitt1.png;Vektor-PDF mit englischem Text;116
+02;imgs/otherslides2/pg_0034.pdf;0cm 7.5cm 0cm 0cm;VL02/pg_0034_ausschnitt1.png;Vektor-PDF mit Text;76
+02;imgs/otherslides2/pg_0035.pdf;0cm 5.5cm 0cm 1.3cm;VL02/pg_0035_ausschnitt1.png;Vektor-PDF mit englischem Text;91
+02;imgs/otherslides2/pg_0036.pdf;0cm 2.5cm 0cm 5cm;VL02/pg_0036_ausschnitt1.png;Vektor-PDF mit Text;174
+02;imgs/otherslides2/pg_0037.pdf;0cm 1.5cm 0cm 5cm;VL02/pg_0037_ausschnitt1.png;Vektor-PDF mit englischem Text;208
+02;imgs/pg_0002.pdf;0cm 0cm 0cm 3cm;VL02/pg_0002_ausschnitt1.png;Vektor-PDF mit englischem Text;155
+02;imgs/pg_0003.pdf;0cm 0cm 0cm 5cm;VL02/pg_0003_ausschnitt1.png;Vektor-PDF mit englischem Text;153
+02;imgs/pg_0005.pdf;0cm 0cm 0cm 3cm;VL02/pg_0005_ausschnitt1.png;Vektor-PDF mit englischem Text;387
+02;Slides/02/imgs/discrete marginalization.png;;VL02/discrete_marginalization.png;;41
+02;Slides/02/imgs/cont marginalization.png;;VL02/cont_marginalization.png;;140
+02;Slides/02/imgs/mixed marginalization.png;;VL02/mixed_marginalization.png;;89
+02;Slides/02/imgs/cont cond probability.png;;VL02/cont_cond_probability.png;;191
+02;Slides/02/imgs/cont cond probability independent.png;;VL02/cont_cond_probability_independent.png;;177
+02;Slides/02/imgs/discrete cond probability.png;;VL02/discrete_cond_probability.png;;60
+02;Slides/02/imgs/Satz von Bayes.png;;VL02/Satz_von_Bayes.png;;277
+02;Slides/02/imgs/estimators4.png;;VL02/estimators4.png;;105
+02;Slides/02/imgs/estimators3.png;;VL02/estimators3.png;;103
+02;Slides/02/imgs/estimators2.png;;VL02/estimators2.png;;198
+02;Slides/02/imgs/estimators.png;;VL02/estimators.png;;196
+02;Slides/02/imgs/bias_and_variance.png;;VL02/bias_and_variance.png;;173
+02;imgs/dl5_6.png;;VL02/dl5_6.png;;133
+02;imgs/biased_unbiased_variance_estimator.png;0cm 11cm 0cm 0cm;VL02/biased_unbiased_variance_estimator_ausschnitt1.png;;141
+02;imgs/biased_unbiased_variance_estimator.png;0cm 0cm 0cm 11cm;VL02/biased_unbiased_variance_estimator_ausschnitt2.png;;146
+02;Slides/02/imgs/histogram_dist.png;;VL02/histogram_dist.png;;39
+02;Slides/02/imgs/Segmentierung.png;;VL02/Segmentierung.png;;57
+02;Slides/02/imgs/normal_dist.png;;VL02/normal_dist.png;;82
+02;Slides/02/imgs/laplace_dist.png;;VL02/laplace_dist.png;;81
+03;imgs/Figure5_5;;VL03/Figure5_5.png;Vektor-PDF mit Text;17
+03;imgs/dl4_2;;VL03/dl4_2.png;Vektor-PDF mit englischem Text;506
+03;imgs/dl_4_3.png;;VL03/dl_4_3.png;;283
+03;imgs/Convex_Function.png;;VL03/Convex_Function.png;;104
+03;imgs/dl_4_1.png;;VL03/dl_4_1.png;;189
+03;imgs/wiki_direc;;VL03/wiki_direc.png;;40
+03;imgs/murphy8_2;;VL03/murphy8_2.jpg;Vektor-PDF mit englischem Text;253
+03;imgs/dl4_4;;VL03/dl4_4.png;Vektor-PDF mit englischem Text;458
+03;imgs/divergence;;VL03/divergence.png;;373
+03;imgs/zick_zack;;VL03/zick_zack.png;;348
+03;imgs/dl8_1;;VL03/dl8_1.png;Vektor-PDF mit englischem Text;541
+03;imgs/batchgd;;VL03/batchgd.png;;113
+03;imgs/stochgd;;VL03/stochgd.png;;114
+03;imgs/dl_alg8_1;;VL03/dl_alg8_1.png;Vektor-PDF mit englischem Text;526
+03;imgs/learningrates.jpeg;;VL03/learningrates.jpg;;24
+03;imgs/loss.jpeg;;VL03/loss.jpg;;33
+03;imgs/resnet;;VL03/resnet.png;Vektor-PDF mit englischem Text;715
+03;imgs/dl4_62;;VL03/dl4_62.png;Vektor-PDF mit englischem Text;348
+03;imgs/dl8_5;;VL03/dl8_5.png;Vektor-PDF mit englischem Text;305
+03;imgs/dl_alg8_2;;VL03/dl_alg8_2.png;Vektor-PDF mit englischem Text;538
+03;imgs/dl_alg8_4;;VL03/dl_alg8_4.png;Vektor-PDF mit englischem Text;574
+03;imgs/dl_alg8_5;;VL03/dl_alg8_5.png;Vektor-PDF mit englischem Text;576
+03;imgs/dl_alg8_6;;VL03/dl_alg8_6.png;Vektor-PDF mit englischem Text;456
+03;imgs/dl_alg8_7;;VL03/dl_alg8_7.png;Vektor-PDF mit englischem Text;471
+04;../01/imgs/neurons.jpg;;VL04/neurons.jpg;;57
+04;../01/imgs/action_potential.jpg;;VL04/action_potential.jpg;;38
+04;../01/imgs/neuron_mathematical_model.png;;VL04/neuron_mathematical_model.jpg;;82
+04;../01/imgs/sigmoid.png;;VL04/sigmoid.png;;58
+04;../01/imgs/multi_layer_neural_net.png;;VL04/multi_layer_neural_net.jpg;;125
+04;imgs/Figure5_1.pdf;;VL04/Figure5_1.png;Vektor-PDF mit Text;42
+04;Slides/04/imgs/activation_functions/sigmoid.png;;VL04/sigmoid.png;;45
+04;Slides/04/imgs/activation_functions/tanh.png;;VL04/tanh.png;;54
+04;Slides/04/imgs/activation_functions/hard_tanh.png;;VL04/hard_tanh.png;;48
+04;Slides/04/imgs/activation_functions/ReLU.png;;VL04/ReLU.png;;53
+04;Slides/04/imgs/activation_functions/LReLU.png;;VL04/LReLU.png;;64
+04;Slides/04/imgs/activation_functions/SoftPlus.png;;VL04/SoftPlus.png;;52
+04;Slides/04/imgs/activation_functions/ELU.png;;VL04/ELU.png;;53
+04;Slides/04/imgs/activation_functions/GELU.png;;VL04/GELU.png;;65
+04;Slides/04/imgs/activation_functions/sin_cos.png;;VL04/sin_cos.png;;107
+04;imgs/Bishop53;;VL04/Bishop53.jpg;Vektor-PDF mit englischem Text;357
+04;Slides/04/imgs/backprop_imgs/comp graph 1.png;;VL04/comp_graph_1.png;;17
+04;Slides/04/imgs/backprop_imgs/comp graph 2.png;;VL04/comp_graph_2.png;;19
+04;Slides/04/imgs/backprop_imgs/gradient 2d.png;;VL04/gradient_2d.png;;84
+04;Slides/04/imgs/backprop_imgs/comp graph 3.png;;VL04/comp_graph_3.png;;28
+04;Slides/04/imgs/backprop_imgs/comp graph 4.png;;VL04/comp_graph_4.png;;35
+04;Slides/04/imgs/backprop_imgs/comp graph 5.png;;VL04/comp_graph_5.png;;43
+04;Slides/04/imgs/backprop_imgs/comp graph 6.png;;VL04/comp_graph_6.png;;56
+04;Slides/04/imgs/backprop_imgs/comp graph 7.png;;VL04/comp_graph_7.png;;184
+04;Slides/04/imgs/backprop_imgs/comp graph neuron.png;;VL04/comp_graph_neuron.png;;77
+04;imgs/backprop_pytorch.png;;VL04/backprop_pytorch.png;;167
+05;imgs/dl8_3;;VL05/dl8_3.png;Vektor-PDF mit englischem Text;546
+05;imgs/sigmoid.eps;;(nicht konvertiert);EPS – einfach als SVG neu zeichnen (Sigmoid-Plot);0
+05;imgs/sigmoidderiv.png;;VL05/sigmoidderiv.png;;4
+05;imgs/Figure5_9a.pdf;;VL05/Figure5_9a.png;Vektor-PDF mit Text;7
+05;imgs/Figure5_9b.pdf;;VL05/Figure5_9b.png;Vektor-PDF mit Text;9
+05;imgs/Figure5_9c.pdf;;VL05/Figure5_9c.png;Vektor-PDF mit Text;9
+05;imgs/pg_0004;5cm 13cm 5cm 3cm;VL05/pg_0004_ausschnitt1.png;Vektor-PDF mit englischem Text;147
+05;imgs/pg_0004;5cm 1cm 5cm 15cm;VL05/pg_0004_ausschnitt2.png;Vektor-PDF mit englischem Text;137
+05;imgs/pg_0005;2cm 8cm 2cm 8cm;VL05/pg_0005_ausschnitt1.png;Vektor-PDF mit englischem Text;99
+05;imgs/dl7_1;;VL05/dl7_1.png;Vektor-PDF mit englischem Text;533
+05;imgs/dlsparse1;;VL05/dlsparse1.png;Vektor-PDF mit englischem Text;510
+05;imgs/dlsparse2;;VL05/dlsparse2.png;Vektor-PDF mit englischem Text;590
+05;imgs/dl7_3;;VL05/dl7_3.png;Vektor-PDF mit englischem Text;496
+05;imgs/Figure5_12a.pdf;;VL05/Figure5_12a.png;Vektor-PDF mit Text;16
+05;imgs/Figure5_12b.pdf;;VL05/Figure5_12b.png;Vektor-PDF mit Text;16
+05;imgs/dl7_4;;VL05/dl7_4.png;Vektor-PDF mit englischem Text;444
+05;Slides/05/imgs/EMA intuition.png;;VL05/EMA_intuition.png;;190
+05;imgs/Figure5_14.pdf;;VL05/Figure5_14.png;;138
+05;imgs/dl7_5;;VL05/dl7_5.png;Vektor-PDF mit englischem Text;658
+05;imgs/dl7_6;;VL05/dl7_6.png;Vektor-PDF mit englischem Text;385
+06;Slides/06/imgs/equivariance.png;;VL06/equivariance.jpg;;228
+06;Slides/06/imgs/invariance2.png;;VL06/invariance2.jpg;;102
+06;Slides/06/imgs/faltung_kreuzkorrelation_intuition.png;;VL06/faltung_kreuzkorrelation_intuition.png;;90
+06;Slides/06/imgs/Outline-of-the-convolutional-layer-2D.png;;VL06/Outline-of-the-convolutional-layer-2D.png;;16
+06;imgs/faltung_1D;;VL06/faltung_1D.png;;155
+06;Slides/06/imgs/fully_connected_1D_2.png;;VL06/fully_connected_1D_2.png;;384
+06;imgs/dl9_3;;VL06/dl9_3.jpg;Vektor-PDF mit englischem Text;225
+06;imgs/dl9_4;;VL06/dl9_4.jpg;Vektor-PDF mit englischem Text;225
+06;Slides/06/imgs/dilation2.png;;VL06/dilation2.png;;240
+06;imgs/dl9_13;;VL06/dl9_13.jpg;Vektor-PDF mit englischem Text;217
+06;imgs/dl9_12;;VL06/dl9_12.png;Vektor-PDF mit englischem Text;283
+06;imgs/dl9_10;;VL06/dl9_10.png;Vektor-PDF mit englischem Text;505
+06;imgs/maxpool.jpeg;;VL06/maxpool.jpg;;27
+06;Slides/06/imgs/Outline-of-the-transposed_convolutional-layer-2D - Kopie.png;;VL06/Outline-of-the-transposed_convolutional-layer-2D_-_Kopie.png;;18
+06;imgs/leNet5.png;;VL06/leNet5.png;;141
+06;imgs/mnistExamples.png;;VL06/mnistExamples.png;;47
+06;imgs/lenet5_errors.png;;VL06/lenet5_errors.png;;392
+06;imgs/features;;VL06/features.jpg;Vektor-PDF mit Text;178
+07;Slides/07/imgs/overview_ILSVRC.png;;VL07/overview_ILSVRC.jpg;;328
+07;imgs/alexnet_layers.jpg;;VL07/alexnet_layers.jpg;;116
+07;imgs/alexnet_gpu.jpg;;VL07/alexnet_gpu.jpg;;135
+07;imgs/alexnet_paper.jpg;;VL07/alexnet_paper.jpg;;101
+07;Slides/07/imgs/Alexnet_ReLU_vs_tanh.png;;VL07/Alexnet_ReLU_vs_tanh.png;;140
+07;imgs/alexnet_training.jpg;;VL07/alexnet_training.jpg;;75
+07;imgs/alexnet_validation.png;;VL07/alexnet_validation.jpg;;338
+07;Slides/07/imgs/overview_ILSVRC_vgg.png;;VL07/overview_ILSVRC_vgg.jpg;;325
+07;imgs/vggnet_single.jpg;;VL07/vggnet_single.jpg;;88
+07;imgs/vggnet_filter.jpg;;VL07/vggnet_filter.jpg;;50
+07;imgs/vggnet_convnets.jpg;;VL07/vggnet_convnets.jpg;;204
+07;Slides/07/imgs/overview_ILSVRC_resnet.png;;VL07/overview_ILSVRC_resnet.jpg;;325
+07;imgs/resnet_revolution_depth.jpg;;VL07/resnet_revolution_depth.jpg;;98
+07;imgs/resnet_depth_comparison.jpg;;VL07/resnet_depth_comparison.jpg;;65
+07;imgs/resnet_at_competitions.jpg;;VL07/resnet_at_competitions.jpg;;119
+07;imgs/plain_net_scaling.png;;VL07/plain_net_scaling.png;;262
+07;imgs/resnet_vgg_contruction.jpg;;VL07/resnet_vgg_contruction.jpg;;180
+07;imgs/resnet_keep_it_simple.jpg;;VL07/resnet_keep_it_simple.jpg;;169
+07;imgs/resnet_plain_residual.jpg;;VL07/resnet_plain_residual.jpg;;116
+07;imgs/resnet_residual_forward.jpg;;VL07/resnet_residual_forward.jpg;;151
+07;imgs/resnet_residual_backward.jpg;;VL07/resnet_residual_backward.jpg;;107
+07;imgs/res_net_scaling.png;;VL07/res_net_scaling.png;;308
+07;imgs/resnet_parameters.jpg;;VL07/resnet_parameters.jpg;;176
+07;Slides/07/imgs/vgg_vs_resnet_1.png;;VL07/vgg_vs_resnet_1.jpg;;175
+07;Slides/07/imgs/vgg_vs_resnet_2.png;;VL07/vgg_vs_resnet_2.png;;190
+07;imgs/Selection_020.png;;VL07/Selection_020.png;;224
+07;imgs/neural_net_activation_visualization.jpg;;VL07/neural_net_activation_visualization.jpg;;209
+07;imgs/Selection_019.png;;VL07/Selection_019.jpg;;117
+07;imgs/visualizing_and_understanding_fig_7_occlusion.png;;VL07/visualizing_and_understanding_fig_7_occlusion.jpg;;236
+07;imgs/Selection_022.png;;VL07/Selection_022.png;;138
+07;imgs/Selection_023.png;;VL07/Selection_023.png;;251
+07;imgs/Selection_018.png;;VL07/Selection_018.png;;278
+07;imgs/visualize_weights_naive.png;;VL07/visualize_weights_naive.jpg;;313
+07;imgs/Selection_024.png;;VL07/Selection_024.png;;53
+07;imgs/Selection_031.png;;VL07/Selection_031.png;;388
+07;imgs/Selection_029.png;;VL07/Selection_029.png;;268
+07;imgs/Selection_030.png;;VL07/Selection_030.jpg;;90
+07;imgs/Selection_032.png;;VL07/Selection_032.png;;183
+07;imgs/Selection_033.png;;VL07/Selection_033.jpg;;136
+07;imgs/Selection_034.png;;VL07/Selection_034.jpg;;204
+07;imgs/feature_inversion_1.png;;VL07/feature_inversion_1.jpg;;137
+07;imgs/feature_inversion_2.png;;VL07/feature_inversion_2.jpg;;187
+07;imgs/texture_synthesis_1.png;;VL07/texture_synthesis_1.jpg;;300
+07;imgs/texture_synthesis_2.png;;VL07/texture_synthesis_2.png;;326
+07;imgs/texture_synthesis_3.png;;VL07/texture_synthesis_3.jpg;;194
+07;imgs/texture_synthesis_4.png;;VL07/texture_synthesis_4.jpg;;406
+07;imgs/texture_synthesis_5.png;;VL07/texture_synthesis_5.jpg;;259
+07;imgs/style_transfer_1.png;;VL07/style_transfer_1.jpg;;201
+07;imgs/style_transfer_2.png;;VL07/style_transfer_2.jpg;;206
+07;imgs/style_transfer_3.png;;VL07/style_transfer_3.jpg;;195
+07;imgs/style_transfer_4.png;;VL07/style_transfer_4.jpg;;330
+07;imgs/style_transfer_uni_bonn_2.png;;VL07/style_transfer_uni_bonn_2.jpg;;293
+07;imgs/adversarial_attack.png;;VL07/adversarial_attack.jpg;;207
+08;Slides/08/imgs/autoencoder.png;;VL08/autoencoder.png;;316
+08;imgs/dl14_1;;VL08/dl14_1.png;Vektor-PDF mit englischem Text;461
+08;Slides/08/imgs/autoencoder_completeness.png;;VL08/autoencoder_completeness.png;;226
+08;imgs/GaussianScatterPCA.png;;VL08/GaussianScatterPCA.png;;95
+08;imgs/pcahinton;;VL08/pcahinton.jpg;Vektor-PDF mit englischem Text;380
+08;Slides/08/imgs/autoencoder_multilayer.png;;VL08/autoencoder_multilayer.jpg;;130
+08;imgs/dl14_3;;VL08/dl14_3.png;Vektor-PDF mit englischem Text;434
+08;imgs/dl14_4;;VL08/dl14_4.png;Vektor-PDF mit englischem Text;322
+08;Slides/08/imgs/DAE_results.png;;VL08/DAE_results.jpg;;132
+08;Slides/08/imgs/encoder-decoder-architecture.png;;VL08/encoder-decoder-architecture.png;;22
+08;Slides/07/imgs/receptive-field-in-convolutional-networks.png;;VL08/receptive-field-in-convolutional-networks.png;;78
+08;Slides/08/imgs/u-net-architecture.png;;VL08/u-net-architecture.png;;101
+08;Slides/08/imgs/TPFPFNTN.pdf;;VL08/TPFPFNTN.png;Vektor-PDF mit Text;33
+09;Slides/09/figures/thispersondoesnotexist.png;;VL09/thispersondoesnotexist.jpg;;153
+09;Slides/09/figures/dalle2.png;;VL09/dalle2.jpg;;157
+09;Slides/09/figures/autoregressive/autoregressive.png;;VL09/autoregressive.jpg;;40
+09;Slides/09/figures/autoregressive/masked_conv.png;;VL09/masked_conv.jpg;;72
+09;Slides/09/figures/autoregressive/blindspot.png;;VL09/blindspot.png;;64
+09;Slides/09/figures/autoregressive/gated_pixelcnn.png;;VL09/gated_pixelcnn.png;;61
+09;Slides/09/figures/autoregressive/color.png;;VL09/color.png;;89
+09;Slides/09/figures/autoregressive/pixelCNN_results_1.png;;VL09/pixelCNN_results_1.jpg;;385
+09;Slides/09/imgs/gan_architektur_inkscape.pdf;;VL09/gan_architektur_inkscape.png;Vektor-PDF mit Text;81
+09;Slides/09/figures/adversarial/pg_0020.pdf;;VL09/pg_0020.png;Vektor-PDF mit englischem Text;244
+09;Slides/09/figures/adversarial/pg_0021.pdf;;VL09/pg_0021.png;Vektor-PDF mit englischem Text;196
+09;Slides/09/figures/adversarial/training.png;;VL09/training.png;;199
+09;Slides/09/figures/adversarial/pg_0028.pdf;;VL09/pg_0028.png;Vektor-PDF mit Text;226
+09;Slides/09/figures/adversarial/pg_0029.pdf;;VL09/pg_0029.jpg;Vektor-PDF mit Text;173
+09;Slides/09/figures/adversarial/cifar-early.png;;VL09/cifar-early.jpg;;67
+09;Slides/09/figures/adversarial/cifar-late.png;;VL09/cifar-late.png;;306
+09;Slides/09/figures/adversarial/pg_0030.pdf;;VL09/pg_0030.jpg;Vektor-PDF mit englischem Text;140
+09;Slides/09/figures/adversarial/model.jpg;;VL09/model.jpg;;82
+09;Slides/09/figures/adversarial/results.jpg;;VL09/results.jpg;;53
+09;Slides/09/figures/flowbased/flow_based_basics.png;;VL09/flow_based_basics.png;;120
+09;Slides/09/figures/flowbased/flow_based_example_2D.png;;VL09/flow_based_example_2D.jpg;;316
+09;Slides/09/figures/flowbased/architecture/affine.jpg;;VL09/affine.jpg;;76
+09;figures/flowbased/architecture/identitiy.jpg;;VL09/identitiy.jpg;;51
+09;Slides/09/figures/flowbased/architecture/permutation.png;;VL09/permutation.png;;159
+09;figures/flowbased/architecture/conv1x1.jpg;;VL09/conv1x1.jpg;;107
+09;figures/flowbased/architecture/flowstep.jpg;;VL09/flowstep.jpg;;31
+09;figures/flowbased/architecture/flow.jpg;;VL09/flow.jpg;;44
+09;figures/flowbased/architecture/squeeze_1.jpg;;VL09/squeeze_1.jpg;;50
+09;figures/flowbased/architecture/squeeze_2.jpg;;VL09/squeeze_2.jpg;;59
+09;figures/flowbased/architecture/squeeze_3.jpg;;VL09/squeeze_3.jpg;;52
+09;Slides/09/figures/flowbased/architecture/temperature_cut.jpg;;VL09/temperature_cut.jpg;;264
+09;Slides/08/imgs/dl14_2;;VL09/dl14_2.png;Vektor-PDF mit englischem Text;465
+09;Slides/08/imgs/VAE_architecture.png;;VL09/VAE_architecture.jpg;;139
+09;Slides/08/imgs/VAE_reparametrisation_1.png;;VL09/VAE_reparametrisation_1.png;;165
+09;Slides/08/imgs/VAE_reparametrisation_2.png;;VL09/VAE_reparametrisation_2.png;;223
+09;Slides/08/imgs/VAE_loss_einfluss.png;;VL09/VAE_loss_einfluss.jpg;;106
+09;Slides/08/imgs/VAE_MNIST_results.png;;VL09/VAE_MNIST_results.png;;262
+09;Slides/09/figures/diffusion/DDPM.png;;VL09/DDPM.png;;205
+09;Slides/09/figures/diffusion/DDPM-training.png;;VL09/DDPM-training.png;;53
+09;Slides/09/figures/diffusion/DDPM-sampling.png;;VL09/DDPM-sampling.png;;48
+09;Slides/09/figures/diffusion/u-net-architecture.png;;VL09/u-net-architecture.png;;101
+09;Slides/10/figures/ddpm_results.png;;VL09/ddpm_results.jpg;;277
+10;Slides/12/figures/transformer_architecture.png;;VL10/transformer_architecture.png;;178
+10;Slides/12/figures/transformer_architecture_embed.png;;VL10/transformer_architecture_embed.png;;203
+10;Slides/12/figures/input_embedding.png;;VL10/input_embedding.png;;337
+10;Slides/12/figures/transformer_architecture_pos_enc.png;;VL10/transformer_architecture_pos_enc.png;;205
+10;Slides/12/figures/transformer_architecture_MHA.png;;VL10/transformer_architecture_MHA.png;;202
+10;Slides/12/figures/transformer_multi_head_attention.png;;VL10/transformer_multi_head_attention.png;;158
+10;Slides/12/figures/transformer_scaled_dot_product_attention.png;;VL10/transformer_scaled_dot_product_attention.png;;92
+10;Slides/12/figures/transformer_attention_visualization.png;;VL10/transformer_attention_visualization.jpg;;173
+10;Slides/12/figures/transformer_architecture_feed_forward.png;;VL10/transformer_architecture_feed_forward.png;;203
+10;Slides/12/figures/transformer_lin_relu_lin.png;;VL10/transformer_lin_relu_lin.png;;22
+10;Slides/12/figures/transformer_architecture_add_norm.png;;VL10/transformer_architecture_add_norm.png;;202
+10;Slides/12/figures/batch_vs_lin_norm.png;;VL10/batch_vs_lin_norm.jpg;;77
+10;Slides/12/figures/transformer_scaling_comparison.png;;VL10/transformer_scaling_comparison.png;;82
+10;Slides/12/figures/GLUE_benchmark.png;;VL10/GLUE_benchmark.png;;233
+10;Slides/10/figures/ViT_architecture.png;;VL10/ViT_architecture.png;;249
+10;Slides/10/figures/ViT_pretraining_results.png;;VL10/ViT_pretraining_results.png;;157
+10;Slides/10/figures/ViT_results.png;;VL10/ViT_results.png;;159
+10;Slides/12/figures/swin_vs_vit.png;;VL10/swin_vs_vit.jpg;;359
+10;Slides/12/figures/swin_transformer.png;;VL10/swin_transformer.png;;251
+10;Slides/12/figures/swin_shifted_window.png;;VL10/swin_shifted_window.jpg;;295
+10;Slides/12/figures/swin_quantitative.png;;VL10/swin_quantitative.jpg;;291
+10;Slides/10/figures/clip_architecture.png;;VL10/clip_architecture.png;;291
+10;Slides/10/figures/clip_results2.png;;VL10/clip_results2.png;;73
+10;Slides/10/figures/clip_results.png;;VL10/clip_results.png;;179
+10;Slides/10/figures/dall_e_2_architecture.png;;VL10/dall_e_2_architecture.jpg;;195
+11;Slides/10/figures/nerf1.png;;VL11/nerf1.png;;283
+11;Slides/10/figures/nerf4.png;;VL11/nerf4.png;;148
+11;Slides/10/figures/nerf5.png;;VL11/nerf5.png;;115
+11;Slides/10/figures/nerf6.png;;VL11/nerf6.jpg;;179
+11;Slides/10/figures/nerf7.png;;VL11/nerf7.jpg;;152
+11;Slides/10/figures/nerf8.png;;VL11/nerf8.jpg;;183
+11;Slides/10/figures/nerf9.png;;VL11/nerf9.jpg;;184
+11;Slides/10/figures/nerf10.png;;VL11/nerf10.jpg;;254
+11;Slides/10/figures/nerf11.png;;VL11/nerf11.jpg;;139
+11;Slides/10/figures/nerf12.png;;VL11/nerf12.jpg;;102
+11;Slides/10/figures/nerf15.png;;VL11/nerf15.png;;50
+11;Slides/11/figures/Nerf/spherical_harmonics_wiki.png;;VL11/spherical_harmonics_wiki.png;;275
+11;Slides/10/figures/nerf14.png;;VL11/nerf14.jpg;;93
+11;Slides/10/figures/nerf13.png;;VL11/nerf13.png;;273
+11;Slides/11/figures/Nerf/nerf_ray2.pdf;;VL11/nerf_ray2.png;;54
+11;Slides/11/figures/Nerf/density.pdf;;VL11/density.png;Vektor-PDF mit Text;20
+11;Slides/11/figures/Nerf/density_integral.pdf;;VL11/density_integral.png;Vektor-PDF mit Text;33
+11;Slides/11/figures/Nerf/transmittance.pdf;;VL11/transmittance.png;Vektor-PDF mit Text;28
+11;Slides/11/figures/Nerf/density_transmittance.pdf;;VL11/density_transmittance.png;Vektor-PDF mit Text;24
+11;Slides/11/figures/Nerf/colors.pdf;;VL11/colors.png;Vektor-PDF mit Text;20
+11;Slides/10/figures/nerf2.png;;VL11/nerf2.jpg;;174
+11;Slides/10/figures/nerf3.png;;VL11/nerf3.jpg;;281
+11;Slides/11/figures/Nerf/instant_ngp_results_1.png;;VL11/instant_ngp_results_1.jpg;;250
+11;Slides/11/figures/Nerf/instant_ngp_architecture.png;;VL11/instant_ngp_architecture.jpg;;194
+11;Slides/11/figures/Nerf/instant_ngp_parameters.png;;VL11/instant_ngp_parameters.png;;177
+11;Slides/11/figures/Nerf/Instant_ngp_MLP_architecture.png;;VL11/Instant_ngp_MLP_architecture.png;;65
+11;Slides/11/figures/Nerf/instant_ngp_results_2.png;;VL11/instant_ngp_results_2.jpg;;450
+12;Slides/12/figures/qrcode_umfrage_2026.png;;VL12/qrcode_umfrage_2026.png;;1
+12;Slides/12/figures/outlook/capturestage-flight.jpg;;VL12/capturestage-flight.jpg;;159
+12;Slides/12/figures/outlook/InVirtuo_Teaser_en.JPG;;VL12/InVirtuo_Teaser_en.jpg;;133
+12;Slides/12/figures/outlook/motion_teaser_2.png;;VL12/motion_teaser_2.png;;381
